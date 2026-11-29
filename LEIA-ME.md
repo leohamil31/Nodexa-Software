@@ -20,7 +20,7 @@
 1. **WhatsApp:** procure `5511999999999` no `index.html`, no `app.js` **e** no `obrigado.html` e coloque o seu número (55 + DDD + número, só números).
    Troque também o texto `(11) 99999-9999`.
 2. **E-mail:** procure `contato@nodexa.com.br` no `index.html`, na `politica-de-privacidade.html`, nos `termos-de-uso.html` e no `llms.txt` e coloque o seu.
-3. **Redes sociais:** procure `https://instagram.com/` e `https://linkedin.com/` e coloque os links dos seus perfis.
+3. **Redes sociais:** o Instagram já está configurado. Para adicionar outra rede, copie o link do Instagram no rodapé de `index.html`.
 4. Apague a linha "Telefone e e-mail de exemplo: troque pelos seus."
 
 O site já está configurado para o endereço do GitHub Pages (`https://leohamil31.github.io/Nodexa-Software`). Quando tiver um domínio próprio, troque esse endereço pelo seu em **todos** estes arquivos: `index.html`, `politica-de-privacidade.html`, `termos-de-uso.html`, `obrigado.html`, `404.html`, `llms.txt`, `robots.txt` e `sitemap.xml`. Sem isso, a imagem de compartilhamento não aparece.
@@ -35,7 +35,7 @@ Leia a `politica-de-privacidade.html` e ajuste o que for diferente na sua empres
 ## Como aparecer no Google
 1. Cadastre o site no Google Search Console (https://search.google.com/search-console) e envie o `sitemap.xml`.
 2. Crie o Perfil da Empresa no Google (https://business.google.com).
-3. Coloque o link do site na bio do Instagram, do LinkedIn e no WhatsApp Business.
+3. Coloque o link do site na bio do Instagram e no WhatsApp Business.
 
 ## Segurança (já incluída)
 - **HTTPS:** a Netlify ativa o cadeado sozinha, e o `_headers` obriga o navegador a sempre usar HTTPS.

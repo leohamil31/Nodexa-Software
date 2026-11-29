@@ -23,7 +23,7 @@
 
   const prefs = () => document.querySelectorAll('[data-cookie-prefs]');
   if (!ativo) {
-    prefs().forEach((a) => { const s = document.createElement('span'); s.textContent = 'Preferências de cookies (nenhum cookie de análise ativo)'; a.replaceWith(s); });
+    prefs().forEach((a) => { a.removeAttribute('data-cookie-prefs'); a.href = (location.pathname.endsWith('politica-de-privacidade.html') ? '' : 'politica-de-privacidade.html') + '#cookies'; });
     return;
   }
 
