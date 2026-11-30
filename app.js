@@ -1,6 +1,6 @@
 /* Nodexa Software — interações do site */
 {
-  const WHATSAPP = '5511999999999'; // troque pelo seu número com DDI e DDD
+  const WHATSAPP = '5541991872176'; // troque pelo seu número com DDI e DDD
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* formulário → WhatsApp */

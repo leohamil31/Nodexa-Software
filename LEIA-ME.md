@@ -17,8 +17,7 @@
 - `robots.txt` e `sitemap.xml`: arquivos que ajudam o Google a encontrar o site
 
 ## Antes de publicar, troque no `index.html`
-1. **WhatsApp:** procure `5511999999999` no `index.html`, no `app.js` **e** no `obrigado.html` e coloque o seu número (55 + DDD + número, só números).
-   Troque também o texto `(11) 99999-9999`.
+1. **WhatsApp:** o número (41) 99187-2176 já está configurado em `index.html`, `app.js` e `obrigado.html` (formato `5541991872176`). Para trocar, procure esse número nos três arquivos.
 2. **E-mail:** procure `contato@nodexa.com.br` no `index.html`, na `politica-de-privacidade.html`, nos `termos-de-uso.html` e no `llms.txt` e coloque o seu.
 3. **Redes sociais:** o Instagram já está configurado. Para adicionar outra rede, copie o link do Instagram no rodapé de `index.html`.
 4. Apague a linha "Telefone e e-mail de exemplo: troque pelos seus."
