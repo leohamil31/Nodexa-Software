@@ -20,11 +20,11 @@
 Projetos feitos sob medida, IA aplicada onde gera ganho real, comunicação direta com quem desenvolve, arquitetura em nuvem pronta para crescer, boas práticas de segurança e LGPD, e suporte depois da entrega.
 
 ## Contato
-- Site: https://leohamil31.github.io/Nodexa-Software/
+- Site: https://nodexasoftwares.vercel.app/
 - E-mail: contatonodexa@gmail.com
 - Instagram: https://www.instagram.com/nodexasoftware/
 - Orçamentos: pelo formulário do site, que abre uma conversa no WhatsApp.
 
 ## Páginas
-- [Início](https://leohamil31.github.io/Nodexa-Software/): serviços, processo, diferenciais, dúvidas frequentes e contato.
-- [Política de Privacidade](https://leohamil31.github.io/Nodexa-Software/politica-de-privacidade.html)
+- [Início](https://nodexasoftwares.vercel.app/): serviços, processo, diferenciais, dúvidas frequentes e contato.
+- [Política de Privacidade](https://nodexasoftwares.vercel.app/politica-de-privacidade.html)

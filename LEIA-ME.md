@@ -21,7 +21,7 @@
 2. **E-mail:** contatonodexa@gmail.com já está configurado em `index.html` (com assunto e mensagem prontos), `politica-de-privacidade.html`, `termos-de-uso.html` e `llms.txt`. Para trocar, procure esse endereço nesses arquivos.
 3. **Redes sociais:** o Instagram já está configurado. Para adicionar outra rede, copie o link do Instagram no rodapé de `index.html`.
 
-O site já está configurado para o endereço do GitHub Pages (`https://leohamil31.github.io/Nodexa-Software`). Quando tiver um domínio próprio, troque esse endereço pelo seu em **todos** estes arquivos: `index.html`, `politica-de-privacidade.html`, `termos-de-uso.html`, `obrigado.html`, `404.html`, `llms.txt`, `robots.txt` e `sitemap.xml`. Sem isso, a imagem de compartilhamento não aparece.
+O endereço oficial do site é o do Vercel (`https://nodexasoftwares.vercel.app`). O GitHub Pages continua no ar como cópia e aponta para o Vercel como oficial. Quando tiver um domínio próprio, troque esse endereço pelo seu em **todos** estes arquivos: `index.html`, `politica-de-privacidade.html`, `termos-de-uso.html`, `obrigado.html`, `404.html`, `llms.txt`, `robots.txt` e `sitemap.xml`. Sem isso, a imagem de compartilhamento não aparece.
 
 Leia a `politica-de-privacidade.html` e ajuste o que for diferente na sua empresa. Se tiver dúvida, peça a um advogado para revisar.
 
@@ -53,7 +53,7 @@ Quando o site ganhar login, banco de dados ou painel, entram os outros itens de 
 Pronto: o aviso de cookies passa a aparecer, e o Analytics só liga para quem clicar em **Aceitar** (como pede a LGPD). Os pedidos de orçamento aparecem no Analytics como o evento `generate_lead`. Enquanto o ID não for colocado, o aviso fica escondido, porque o site não usa nenhum cookie.
 
 ## Publicado no GitHub Pages
-O site está no ar em **https://leohamil31.github.io/Nodexa-Software/** e atualiza sozinho a cada envio (push) para a branch `main` do repositório.
+O site está no ar em **https://nodexasoftwares.vercel.app** (oficial) e em https://leohamil31.github.io/Nodexa-Software/ (cópia), e atualiza sozinho a cada envio (push) para a branch `main` do repositório.
 
 Para usar um domínio próprio no GitHub Pages: em *Settings → Pages → Custom domain* coloque o domínio, aponte o DNS no registro.br como o GitHub indicar e marque *Enforce HTTPS*.
 
