@@ -18,9 +18,8 @@
 
 ## Antes de publicar, troque no `index.html`
 1. **WhatsApp:** o número (41) 99187-2176 já está configurado em `index.html`, `app.js` e `obrigado.html` (formato `5541991872176`). Para trocar, procure esse número nos três arquivos.
-2. **E-mail:** procure `contato@nodexa.com.br` no `index.html`, na `politica-de-privacidade.html`, nos `termos-de-uso.html` e no `llms.txt` e coloque o seu.
+2. **E-mail:** contatonodexa@gmail.com já está configurado em `index.html` (com assunto e mensagem prontos), `politica-de-privacidade.html`, `termos-de-uso.html` e `llms.txt`. Para trocar, procure esse endereço nesses arquivos.
 3. **Redes sociais:** o Instagram já está configurado. Para adicionar outra rede, copie o link do Instagram no rodapé de `index.html`.
-4. Apague a linha "Telefone e e-mail de exemplo: troque pelos seus."
 
 O site já está configurado para o endereço do GitHub Pages (`https://leohamil31.github.io/Nodexa-Software`). Quando tiver um domínio próprio, troque esse endereço pelo seu em **todos** estes arquivos: `index.html`, `politica-de-privacidade.html`, `termos-de-uso.html`, `obrigado.html`, `404.html`, `llms.txt`, `robots.txt` e `sitemap.xml`. Sem isso, a imagem de compartilhamento não aparece.
 
