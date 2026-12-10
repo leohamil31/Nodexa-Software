@@ -112,7 +112,7 @@
       moveInd();
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
-  ['servicos', 'como', 'porque', 'duvidas', 'contato', 'inicio'].forEach((id) => { const el = document.getElementById(id); if (el) spy.observe(el); });
+  ['lancamento', 'case', 'servicos', 'como', 'porque', 'duvidas', 'contato', 'inicio'].forEach((id) => { const el = document.getElementById(id); if (el) spy.observe(el); });
 
   /* surgir ao rolar */
   document.querySelectorAll('[data-stagger]').forEach((g) => {
